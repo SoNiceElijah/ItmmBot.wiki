@@ -142,7 +142,8 @@ checkLink : async (id:Number, href:String) => Boolean
 
 ------
 
-// Изменилось ли расписание у группы, через hash предметов. Тоже перетирает hash, если он изменился и возвращает false
+// Изменилось ли расписание у группы, через hash предметов. 
+// Тоже перетирает hash, если он изменился и возвращает false
 checkHash : async (gr:String,sub:String, hash:String) => Boolean
 
 ------
@@ -216,4 +217,4 @@ userOption : async (id, op) => ????
 
 
 
-``` ------------- SoNiceElijah [2020] ------------- ```
+``` -------------------------- SoNiceElijah [2020] -------------------------- ```
