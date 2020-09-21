@@ -1,6 +1,6 @@
 # ```ItmmBot```
 
-[Установка](https://github.com/SoNiceElijah/ItmmBot/wiki/Install) | [Маппер](https://github.com/SoNiceElijah/ItmmBot/wiki/Mapper) | [Что можно сделать]()
+[Установка](https://github.com/SoNiceElijah/ItmmBot/wiki/Install) | [Маппер](https://github.com/SoNiceElijah/ItmmBot/wiki/Mapper) | [Что можно сделать](https://github.com/SoNiceElijah/ItmmBot/wiki/Features)
 
 Пока у меня есть немного вдохновения, почему бы не написать wiki касательно того, что тут есть и что можно сделать.
 
