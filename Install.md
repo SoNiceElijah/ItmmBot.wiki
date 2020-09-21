@@ -15,7 +15,7 @@
 
 1. npm install
 2. pip install xlrd
-3. mongod (<mongodb folder>/bin/mongod)
+3. mongod (\<mongodb folder\>/bin/mongod)
 4. make sure db is running
 5. node bot.js
 
